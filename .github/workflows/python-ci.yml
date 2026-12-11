@@ -63,7 +63,7 @@ jobs:
           # shellcheck disable=SC2086
           sudo apt-get install --yes --no-install-recommends $SYSTEM_PACKAGES
 
-      - uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: true
           cache-dependency-glob: ${{ inputs.working-directory }}/uv.lock
