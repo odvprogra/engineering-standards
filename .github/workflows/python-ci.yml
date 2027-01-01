@@ -63,7 +63,7 @@ jobs:
           # shellcheck disable=SC2086
           sudo apt-get install --yes --no-install-recommends $SYSTEM_PACKAGES
 
-      - uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: true
           cache-dependency-glob: ${{ inputs.working-directory }}/uv.lock
@@ -107,7 +107,7 @@ jobs:
           path: ${{ inputs.working-directory }}/coverage.xml
           if-no-files-found: ignore
 
-      - uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+      - uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         if: env.CODECOV_TOKEN != ''
         with:
           token: ${{ env.CODECOV_TOKEN }}
